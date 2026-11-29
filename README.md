@@ -20,7 +20,7 @@ A clean Windows desktop app for saving audio from YouTube as MP3.
 
 <div align="center">
 
-![LoadPleng interface preview](docs/images/loadpleng-ui-preview.png)
+![LoadPleng interface preview](docs/images/image.png)
 
 *Design preview of the LoadPleng interface.*
 
