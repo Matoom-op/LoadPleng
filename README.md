@@ -6,11 +6,11 @@
 
 A clean Windows desktop app for saving audio from YouTube as MP3.
 
-[![Download LoadPleng](https://img.shields.io/badge/Download-Windows%20x64-7C5CFC?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/Matoom-op/LoadPleng/releases/download/v0.1.0/RUSTUBE_0.1.0_x64-setup.exe)
+[![Download LoadPleng](https://img.shields.io/badge/Download-Windows%20x64-7C5CFC?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/Matoom-op/LoadPleng/releases/download/v0.1.0/LoadPleng_0.1.0_x64-setup.exe)
 [![Latest Release](https://img.shields.io/github/v/release/Matoom-op/LoadPleng?style=for-the-badge&color=242938&label=LATEST)](https://github.com/Matoom-op/LoadPleng/releases/latest)
 [![Third-party notices](https://img.shields.io/badge/THIRD--PARTY-NOTICES-242938?style=for-the-badge)](src-tauri/resources/THIRD_PARTY_NOTICES.txt)
 
-**[Download Setup](https://github.com/Matoom-op/LoadPleng/releases/download/v0.1.0/RUSTUBE_0.1.0_x64-setup.exe)** · [All releases](https://github.com/Matoom-op/LoadPleng/releases) · [ภาษาไทย](#ภาษาไทย)
+**[Download Setup](https://github.com/Matoom-op/LoadPleng/releases/download/v0.1.0/LoadPleng_0.1.0_x64-setup.exe)** · [All releases](https://github.com/Matoom-op/LoadPleng/releases) · [ภาษาไทย](#ภาษาไทย)
 
 </div>
 
@@ -43,7 +43,7 @@ LoadPleng makes it simple to download audio from videos you own or are authorize
 ## 🚀 Install
 
 1. Click the **Download for Windows** button above.
-2. Run `RUSTUBE_0.1.0_x64-setup.exe`.
+2. Run `LoadPleng_0.1.0_x64-setup.exe`.
 3. Open LoadPleng, paste a video link, and download.
 
 > LoadPleng is currently provided as a Windows x64 installer.
