@@ -1,0 +1,26 @@
+RUSTUBE BUNDLED MEDIA TOOL NOTICES
+=================================
+
+These tools are distributed as separate executables and are launched by RUSTUBE.
+
+1. yt-dlp
+---------
+Bundled version: 2026.11.23
+License: GPL-3.0-or-later for the PyInstaller standalone executable and its combined components.
+Project and source: https://github.com/yt-dlp/yt-dlp
+Release files and source archive: https://github.com/yt-dlp/yt-dlp/releases
+Third-party license notices: https://github.com/yt-dlp/yt-dlp/blob/master/THIRD_PARTY_LICENSES.txt
+
+2. FFmpeg
+----------
+Bundled build: FFmpeg 9.1 full shared build by Gyan, configured with --enable-gpl --enable-version3.
+License: GPL-3.0-or-later for this build configuration.
+FFmpeg source: https://ffmpeg.org/download.html
+FFmpeg license information: https://ffmpeg.org/legal.html
+Gyan build project: https://github.com/GyanD/codexffmpeg
+
+RUSTUBE invokes these as separate child processes. The media tools remain their
+respective upstream projects and are not part of RUSTUBE's Rust source code.
+Check the linked upstream project pages for corresponding source and full license
+texts before redistributing this installer. This notice is informational and is
+not legal advice.
