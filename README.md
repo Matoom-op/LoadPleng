@@ -16,6 +16,16 @@ A clean Windows desktop app for saving audio from YouTube as MP3.
 
 ---
 
+## 👀 Preview
+
+<div align="center">
+
+![LoadPleng interface preview](docs/images/loadpleng-ui-preview.png)
+
+*Design preview of the LoadPleng interface.*
+
+</div>
+
 ## ✨ What is LoadPleng?
 
 LoadPleng makes it simple to download audio from videos you own or are authorized to save. Paste a link, choose your download, and find the finished track in your folder.

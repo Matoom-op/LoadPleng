@@ -1,7 +1,7 @@
-RUSTUBE BUNDLED MEDIA TOOL NOTICES
+LoadPleng BUNDLED MEDIA TOOL NOTICES
 =================================
 
-These tools are distributed as separate executables and are launched by RUSTUBE.
+These tools are distributed as separate executables and are launched by LoadPleng.
 
 1. yt-dlp
 ---------
@@ -19,8 +19,8 @@ FFmpeg source: https://ffmpeg.org/download.html
 FFmpeg license information: https://ffmpeg.org/legal.html
 Gyan build project: https://github.com/GyanD/codexffmpeg
 
-RUSTUBE invokes these as separate child processes. The media tools remain their
-respective upstream projects and are not part of RUSTUBE's Rust source code.
+LoadPleng invokes these as separate child processes. The media tools remain their
+respective upstream projects and are not part of LoadPleng's Rust source code.
 Check the linked upstream project pages for corresponding source and full license
 texts before redistributing this installer. This notice is informational and is
 not legal advice.

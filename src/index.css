@@ -2,7 +2,7 @@
 
 :root { font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #f3f1f8; background: #0b0b10; font-synthesis: none; text-rendering: optimizeLegibility; }
 * { box-sizing: border-box; }
-body { margin: 0; min-width: 360px; min-height: 100vh; }
+body { margin: 0; min-width: 360px; min-height: 100vh; background: #080611; }
 [lang="th"] { font-family: var(--thai-font, "Leelawadee UI"), Tahoma, sans-serif; }
 button, textarea, select, input { font: inherit; }
 button { cursor: pointer; }
@@ -13,3 +13,53 @@ button { cursor: pointer; }
 [data-accent] [class~="focus:border-violet-500/40"]:focus { border-color: color-mix(in srgb, var(--accent) 50%, transparent) !important; }
 .scrollbar::-webkit-scrollbar { width: 6px; }
 .scrollbar::-webkit-scrollbar-thumb { background: #302d3b; border-radius: 10px; }
+
+.app-shell { background: radial-gradient(ellipse at 82% -12%, #35105b 0, transparent 40%), radial-gradient(ellipse at 80% 72%, #1a0b31 0, transparent 42%), #090611; }
+.sidebar { background: linear-gradient(180deg, rgba(15, 8, 29, .98), rgba(9, 6, 18, .98)); border-color: rgba(174, 90, 255, .16); box-shadow: 12px 0 50px #05020e66; }
+.brand-mark img { display: block; aspect-ratio: 1; object-fit: cover; box-shadow: 0 0 42px #8f20ff22; }
+.sidebar nav button { min-height: 46px; border: 1px solid transparent; font-size: 12px; }
+.sidebar nav button[style*="background-color"] { border-color: color-mix(in srgb, var(--accent) 42%, transparent); box-shadow: 0 0 24px color-mix(in srgb, var(--accent) 28%, transparent), inset 0 0 18px color-mix(in srgb, var(--accent) 14%, transparent); color: #fff !important; }
+.sidebar-note { background: linear-gradient(135deg, #1b0e31, #100b20); border-color: #8b5cf633; box-shadow: 0 0 32px #7d28d512; }
+.topbar { background: rgba(9, 6, 18, .66); backdrop-filter: blur(18px); }
+.hero-banner { position: relative; isolation: isolate; display: flex; min-height: 222px; overflow: hidden; align-items: center; justify-content: space-between; padding: 28px 34px; border: 1px solid #a855f755; border-radius: 22px; background: radial-gradient(ellipse at 78% 44%, #7127a744 0, transparent 36%), linear-gradient(112deg, #160b27 0%, #10091d 52%, #1e0b36 100%); box-shadow: inset 0 0 50px #962cff0c, 0 12px 50px #05020c66; }
+.hero-banner::before, .hero-banner::after { position: absolute; z-index: -1; content: ""; pointer-events: none; }
+.hero-banner::before { inset: -1px; opacity: .6; background: linear-gradient(130deg, transparent 28%, #a536ff14 28.2%, transparent 50%), linear-gradient(315deg, transparent 65%, #6516a51c 65.2%, transparent 88%); }
+.hero-banner::after { top: -100px; right: 12%; width: 400px; height: 400px; border: 1px solid #d17aff22; border-radius: 50%; box-shadow: 0 0 0 30px #b454ff09, 0 0 0 70px #b454ff06; }
+.hero-copy { position: relative; z-index: 1; max-width: 620px; }
+.hero-copy h1 { margin: 0; font-size: clamp(25px, 3vw, 38px); font-weight: 750; letter-spacing: -.045em; line-height: 1.15; text-shadow: 0 0 35px #bd65ff33; }
+.hero-copy p { margin-top: 8px; color: #c2a9dc; font-size: 14px; }
+.hero-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.hero-pills span { display: inline-flex; align-items: center; gap: 7px; border: 1px solid #c77aff2b; border-radius: 999px; background: #1e1030a8; padding: 7px 11px; color: #e7d8f6; font-size: 10px; }
+.hero-pills svg { color: #d177ff; }
+.hero-art { position: relative; display: grid; width: 230px; height: 180px; flex: 0 0 230px; place-items: center; margin-right: 2%; }
+.hero-disc { display: grid; width: 126px; height: 126px; place-items: center; border: 1px solid #e6b5ff9c; border-radius: 32px; background: linear-gradient(140deg, #c526f7, #6015b1 60%, #311160); color: #fff; box-shadow: 0 16px 50px #b12aff66, inset 0 1px #ffffff77; transform: rotate(-8deg); }
+.hero-disc svg { filter: drop-shadow(0 4px 16px #eea2ff9c); }
+.hero-orbit { position: absolute; width: 230px; height: 78px; border: 3px solid #d991ff; border-left-color: transparent; border-right-color: #9228db; border-radius: 50%; box-shadow: 0 0 16px #bd54ff, inset 0 0 13px #bd54ff66; transform: rotate(-21deg); }
+.hero-spark { position: absolute; color: #e89aff; font-size: 34px; text-shadow: 0 0 18px #d642ff; }
+.spark-one { top: 10px; left: 2px; }.spark-two { right: 3px; bottom: 5px; }
+.download-card { border-color: #a949fa9c; background: linear-gradient(120deg, #160d27f5, #0f0b1df5 56%, #1b0c2df2); box-shadow: 0 0 38px #8428d51c, inset 0 0 38px #6822a20d; }
+.download-icon { display: grid; width: 38px; height: 38px; flex: 0 0 auto; place-items: center; border: 1px solid #d28cff44; border-radius: 13px; background: #ac46ff1c; color: #dda8ff; box-shadow: 0 0 20px #a33eff22; }
+.url-input, .folder-select, .format-select, .search-input { border-color: #9f62d535; background: #0c0816; }
+.url-input:focus, .search-input:focus { box-shadow: 0 0 0 3px #9b4bff16; }
+.download-button { box-shadow: 0 0 25px color-mix(in srgb, var(--accent) 50%, transparent), inset 0 1px #ffffff55; }
+.stat-card { border-color: #a855f733; background: linear-gradient(110deg, #160e27, #100b1d 65%, #1c0d2d); box-shadow: inset 0 0 25px #9e37ff0a; }
+.stat-icon { background: #a83dff1b; box-shadow: 0 0 20px #a339ff24; }
+.list-card { border-color: #9748d84d; background: linear-gradient(135deg, #120d20, #0d0a18 68%, #170c27); box-shadow: 0 14px 42px #03010770; }
+.task-row { transition: background .18s ease; }
+.task-row:hover { background: #a755ff0c; }
+
+@media (max-width: 760px) {
+  .hero-banner { min-height: 190px; padding: 22px; }
+  .hero-art { width: 150px; height: 140px; flex-basis: 150px; margin-right: 0; transform: scale(.78); }
+  .hero-pills span { padding: 6px 8px; }
+}
+@media (max-width: 560px) {
+  .hero-banner { min-height: auto; padding: 20px; }
+  .hero-art { position: absolute; right: -62px; bottom: -52px; opacity: .28; }
+  .hero-copy { max-width: 100%; }
+  .hero-copy p { max-width: 245px; }
+  .hero-pills { max-width: 300px; }
+  .download-card { padding: 16px; }
+  .download-card > div:first-child > div:last-child { display: none; }
+  .folder-select { width: 100%; }
+}

@@ -32,7 +32,7 @@ fn bundled_tools_dir(app: &tauri::AppHandle) -> Result<PathBuf, String> {
     if development_dir.join("yt-dlp.exe").is_file() && development_dir.join("ffmpeg.exe").is_file() { return Ok(development_dir); }
     let resource_dir = app.path().resolve("resources/bin", BaseDirectory::Resource).map_err(|e| format!("Cannot resolve bundled media tools: {e}"))?;
     if resource_dir.join("yt-dlp.exe").is_file() && resource_dir.join("ffmpeg.exe").is_file() { Ok(resource_dir) }
-    else { Err("Bundled yt-dlp or FFmpeg is missing. Reinstall RUSTUBE.".into()) }
+    else { Err("Bundled yt-dlp or FFmpeg is missing. Reinstall LoadPleng.".into()) }
 }
 fn hide_console(command: &mut Command) {
     #[cfg(windows)]
@@ -146,5 +146,5 @@ pub fn run() {
     tauri::Builder::default().plugin(tauri_plugin_dialog::init()).manage(AppState { cancellations: Mutex::new(HashMap::new()), semaphore: Mutex::new(Arc::new(Semaphore::new(5))) })
         .invoke_handler(tauri::generate_handler![start_downloads,cancel_download,open_download_folder,check_tools])
         .setup(|app| { let handle = app.handle().clone(); tauri::async_runtime::spawn(async move { loop { handle.state::<AppState>().cancellations.lock().await.retain(|_, token| !token.is_cancelled()); tokio::time::sleep(Duration::from_secs(45)).await; } }); Ok(()) })
-        .run(tauri::generate_context!()).expect("error while running RUSTUBE");
+        .run(tauri::generate_context!()).expect("error while running LoadPleng");
 }
