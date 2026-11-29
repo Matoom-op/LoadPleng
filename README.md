@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🎧 LoadPleng
+# 🎧 LoadPleng (โหลดเพลง)
 
 ### Your soundtrack, one click away.
 
